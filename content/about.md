@@ -17,6 +17,8 @@ title: " Judy Kendall Writer"
 
 ![](images/IMG_7606.JPG)
 
+<div class="image-left"><p></p><img src="images/book.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
+
 ## About
 
 **Award-winning published poet, visual text creator and researcher into creative processes, with a strong interest in the human relation to the natural world.**

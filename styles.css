@@ -74,7 +74,6 @@
 
     .image-left img {
       float: left;
-      width: 32%;
       margin: 0 1.2rem 1rem 0;
     }
 
@@ -96,6 +95,13 @@
       margin: 1rem auto;
     }
 
+    img.retro-icon {
+      width: 96px;
+      height: auto;
+      image-rendering: pixelated;
+    }
+
+
     @media (max-width: 500px) {
       .image-left img,
       .image-right img {
@@ -104,4 +110,6 @@
         width: 65%;
         margin: 1rem auto;
       }
-    }<style>
+
+
+    }

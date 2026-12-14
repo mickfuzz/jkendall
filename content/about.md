@@ -5,7 +5,7 @@ title: " Judy Kendall Writer"
 
 **poet, haiku writer, visual text creator, thinker, creative workshop facilitator**
 
-![](images/JudySept2019.jpg)
+![Sept](images/judy/JudySept2019.jpg)
 
 ```
                                                        **travelling light**

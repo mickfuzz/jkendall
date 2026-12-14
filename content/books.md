@@ -1,5 +1,5 @@
 <!--
-title: Home Page
+title: Books
 -->
 # Image placement experiments
 

@@ -17,7 +17,7 @@ title: " Judy Kendall Writer"
 
 ![](images/IMG_7606.JPG)
 
-<div class="image-left"><p></p><img src="images/book.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
+<div class="image-left"><p></p><img src="images/judy/JudySept2019.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
 
 ## About
 

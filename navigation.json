@@ -4,6 +4,6 @@
     { "label": "About", "page": "about" },
     { "label": "Books", "page": "books" },
     { "label": "News", "page": "news" },
-    { "label": "Contact", "page": "contact" }
+    { "label": "Links", "page": "contact" }
   ]
 }

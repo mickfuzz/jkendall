@@ -5,6 +5,6 @@ title: Link Page
 
 More links
 
-## Other things
+## Links to our partners
 
-> A quote about things.
+[Tod Makery](http://todmordenmakery.org.uk)

@@ -77,7 +77,7 @@ For a copy of this visual poetry collection, *insatiable carrot*, email [info@ci
 
 ![](images/judy/PtoP.jpg)
 
-*Poet to Poet*, listed in the Guardian's roundup of best books of 2012, “… gives a fascinating insight into Thomas’s transition from prose hack to major poet.” – The Guardian “This marvellous book about the thankless, frustrating task of, well, keeping on keeping on. But, frankly, what else can a poor poet ever do?” – The Tablet “Poet to Poet, a well-edited edition of the letters Thomas wrote de la Mare. Reading these letters leaves one realizing yet again the measure of Thomas’ prodigious talent and of the man himself” – Washington Times This book offers more insight into the highly influential writer and poet Edward Thomas through his correspondence with Walter de la Mare: 318 letters from between 1906 and 1917, of which only three have been previously published. They are presented in an accessible, enjoyable but scholarly volume. Published by Seren Books (Poetry Wales Press). ([https://www.serenbooks.com/book/poet-to-poet-edward-thomass-letters-to-walter-de-la-mare/)](https://www.serenbooks.com/book/poet-to-poet-edward-thomass-letters-to-walter-de-la-mare/)
+*Poet to Poet*, listed in the Guardian's roundup of best books of 2012, “… gives a fascinating insight into Thomas’s transition from prose hack to major poet.” – The Guardian “This marvellous book about the thankless, frustrating task of, well, keeping on keeping on. But, frankly, what else can a poor poet ever do?” – The Tablet “Poet to Poet, a well-edited edition of the letters Thomas wrote de la Mare. Reading these letters leaves one realizing yet again the measure of Thomas’ prodigious talent and of the man himself” – Washington Times This book offers more insight into the highly influential writer and poet Edward Thomas through his correspondence with Walter de la Mare: 318 letters from between 1906 and 1917, of which only three have been previously published. They are presented in an accessible, enjoyable but scholarly volume. Published by Seren Books (Poetry Wales Press) ([https://www.serenbooks.com/book/poet-to-poet-edward-thomass-letters-to-walter-de-la-mare/)](https://www.serenbooks.com/book/poet-to-poet-edward-thomass-letters-to-walter-de-la-mare/)
 
 ![](images/judy/ClimbingP.jpg)
 
@@ -85,7 +85,7 @@ Two poems from *Climbing Postcards* were shortlisted for Bridport Poetry Prize, 
 
 ![](images/judy/ETOrigins.jpg)
 
-*Edward Thomas: The Origins of His Poetry* investigates Edward Thomas's composing processes, drawing on material from his letters, his poems and his prose books. It looks at his relation to the land and landscape and includes detailed and illuminating new readings of his poems and close study of many of his hitherto relatively neglected prose works. Published by University of Wales Press. ([**https://www.uwp.co.uk/book/edward-thomas/).**](https://www.uwp.co.uk/book/edward-thomas/)
+*Edward Thomas: The Origins of His Poetry* investigates Edward Thomas's composing processes, drawing on material from his letters, his poems and his prose books. It looks at his relation to the land and landscape and includes detailed and illuminating new readings of his poems and close study of many of his hitherto relatively neglected prose works. Published by University of Wales Press ([**https://www.uwp.co.uk/book/edward-thomas/).**](https://www.uwp.co.uk/book/edward-thomas/)
 
 ![](images/judy/Drier.jpg)
 

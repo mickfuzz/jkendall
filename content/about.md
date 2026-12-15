@@ -5,7 +5,7 @@ title: " Judy Kendall Writer"
 
 **poet, haiku writer, visual text creator, thinker, creative workshop facilitator**
 
-![Sept](images/judy/JudySept2019.jpg)
+![](images/judy/mountains.JPG)
 
 ```
                                                        **travelling light**
@@ -17,7 +17,9 @@ title: " Judy Kendall Writer"
 
 ![](images/IMG_7606.JPG)
 
-<div class="image-left"><p></p><img src="images/judy/JudySept2019.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
+![](images/judy/JudyLake.JPG)
+
+<div class="image-left"><img src="images/judy/JudySept2019.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
 
 ## About
 
@@ -35,6 +37,8 @@ title: " Judy Kendall Writer"
 
 ![](images/Cabbage%20poetry%20reading%20Stirred%20copy.jpg)
 
+![](images/judy/Cabbage.jpg)
+
 **Previously associate professor and reader in Visual Text and Creative Translation at Salford University.**
 
 **Spent ten years living, teaching and creating in Japan and Zimbabwe.**
@@ -43,11 +47,15 @@ title: " Judy Kendall Writer"
 
 **A visual poetry collection, *Antarctica is Everywhere,* exploring Antarctica and the relation of the human to the environment (one poem longlisted for the 2026 Bridport Prize).**
 
+![](images/judy/icebergs.jpeg)
+
 ![](images/IMG_5412.jpeg)
 
 **‘Resisting Singular Dominance’, ongoing creative and academic experiments investigating ways literary uses of the stutter can open up new paths of thinking, creating and writing,**
 
 ![](images/IMG_5056.jpg)
+
+/
 
 ***Radical Writing*, a collaborative exploration with Professor Ursula Hurley into performative experimental modes of creative/critical writing practice that do not need to be meta-spoken.**
 

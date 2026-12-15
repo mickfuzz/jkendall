@@ -41,6 +41,8 @@ title: " Judy Kendall Writer"
 
 **Previously associate professor and reader in Visual Text and Creative Translation at Salford University.**
 
+![](images/judy/YellPenguin.jpg)
+
 **Spent ten years living, teaching and creating in Japan and Zimbabwe.**
 
 ## Projects
@@ -96,3 +98,15 @@ Featured in Forward anthology of best poems of 2007. For a copy, email [info@cin
 ![](images/judy/Joy.jpg)
 
 Two poems from *Joy Change* featured in Forward anthology of best poems of 2010, and best poems of first decade of 21st century. For a copy, email [info@cinnamonpress.com](mailto:info@cinnamonpress.com) ([**https://cinnamonpress.com/contact/),**](https://cinnamonpress.com/contact/) or contact the author
+
+## Experiments
+
+![](images/judy/2Penguins.PNG)
+
+**I’m always open to new creative ideas, and have a strong interest in collaborative creative translation projects. So if there is something you would like to develop, feel free to contact me.**
+
+## Contact
+
+Judy Kendall [saiwaicho@yahoo.co.uk](mailto:saiwaicho@yahoo.co.uk)
+
+![](images/judy/Sheep.jpeg)
